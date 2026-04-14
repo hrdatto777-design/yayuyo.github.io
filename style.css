@@ -1,0 +1,246 @@
+body {
+    margin: 0;
+    font-family: "Hiragino Sans", sans-serif;
+    background-color:  #fdbac4;
+}
+
+/* Header */
+.header {
+    height: 85px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #fddbe1;
+    color: #fff;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 300px;   
+    height: 85px;
+}
+
+
+#nav_inner {
+    position: fixed;       /* 画面に固定 */
+    top: 0;
+    right: -100%;          /* 初期状態は画面外に隠す */
+    width: 40%;            /* メニュー幅 */
+    height:100%;
+    background: #fb6a7a;
+    transition: right 0.3s ease; /* スライドアニメーション */
+    z-index: 1000;
+  }
+  
+  #nav_inner.open {
+    right: 0; 
+  }
+
+  .inner #menu {
+    font-size:2em ;
+    text-align: center;
+    line-height: 1.8;
+    font-family: "Broadway";
+    }
+
+    #menu {
+        list-style: none;      
+        gap: 20rem;             
+      }
+      
+      #menu a {
+        color: #ffffff;           
+        font-weight: bold;
+      }
+      
+      #menu a:hover {
+        color: #333333;        
+      }
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero-img {
+    width: 100%;
+    display: block;
+    padding: 5px 0 0 0;
+    background:  #fdbac4;
+}
+
+/* Intro */
+.intro {
+    text-align: center;
+    background:  #fdbac4;
+}
+
+.intro-text {
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1.8;
+    font-family: "BIZ UDPゴシック";
+    font-weight: bold;
+    font-size: 3em;
+    color: #ffffff;              /* 本体の文字色 */
+    -webkit-text-stroke: 1.5px #ee2d42; /* 縁の色（ピンク） */
+
+    background-image: url("images/背景画像　縞々.jpg"); /* 背景画像を文字部分に適用 */
+    /* background-size: cover;       横幅いっぱいに広げる */
+    background-position: center;  /* 中央に配置 */
+    background-repeat: no-repeat; /* 繰り返しなし */
+
+    width: 100%; 
+    display: block; 
+
+}
+
+/* Special section */
+
+.special {
+    background:  #fdbac4;
+    color: white;
+    text-align: center;
+}
+
+.special h2 {
+    margin: 0; 
+    width: 100%;
+    background-color: #fb6a7a;
+    font-size: 2.3em;
+
+    font-family: "Broadway";
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    overflow: hidden;
+  
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .wrapper {
+    display: flex;
+    animation: loop-text 5s linear infinite;
+  }
+
+  .double-content {
+    display: inline-block;
+    font-size: 6rem;
+    white-space: nowrap;
+  }
+
+  @keyframes loop-text {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+.item {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 30px;
+    /* margin-bottom: 40px; */
+}
+
+.item img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.item .text {
+    color: #ee2d42;
+    font-size: 1.5em;
+    font-weight: bold;
+    width: 45%;
+    line-height: 1.8;
+}
+
+.item.reverse {
+    flex-direction: row-reverse;
+    padding: 40px;
+    margin: 10px 0;
+    background-color: #fdbac4;
+    border-bottom : 5px dotted #f6e4d2; 
+    border-top : 5px dotted #f6e4d2; 
+}
+
+/* #ribbon .ribbon{
+  width: 100%; 
+  height: 50%;
+  display: block; 
+} */
+
+#sub_comment {
+  background-image: url("images/背景\　波素材.jpg"); 
+  background-size: cover;       /*横幅いっぱいに広げる*/
+  background-position: center;  /* 中央に配置 */
+  background-repeat: no-repeat; /* 繰り返しなし */  
+  height: 450px;
+  position: relative;
+  width: 100%; 
+  display: block; 
+  /* border-bottom : 5px solid #fb6a7a;  */
+  overflow: hidden;
+  color: #ffffff;
+  font-weight: bold;
+  line-height: 1.5;
+  font-size: 25px;
+}
+
+.sub_comment {
+  padding-left: 70px;
+  padding-top: 70px;
+  width: 45%;
+  float: left;
+}
+
+/* Footer */
+
+.footer {  
+  background: #fddbe1;
+  color: #fb6a7a;           
+  font-weight: bold;
+  text-align: center;
+  padding: 0 0 50px 0;
+}
+
+.footer #ribbon .ribbon {
+  width: 100vw;
+  background-color: #fb6a7a;
+}
+
+.footer ul {
+  list-style: none;   
+  padding: 0;         /* 左余白 */
+  margin: 0;          /* 上下余白 */
+}
+.footer li {
+    display: inline-block; /* 横並び */
+    margin-right: 20px;    /* 間隔*/
+}
+.footer li  a:hover {
+    color: #fb6a7a;        
+  }
+
+
+
+@media (max-width: 768px) {
+    .item {
+        flex-direction: column !important;
+    }
+    .item img,
+    .item .text {
+        width: 90%;
+    }
+}

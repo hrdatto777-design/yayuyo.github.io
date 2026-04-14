@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary's Cake</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        $(function() {
+          $("#nav_icon").on("click", function() {
+            $("#nav_inner").addClass("open");
+          });
+          $("#nav_icon_close").on("click", function() {
+            $("#nav_inner").removeClass("open");
+          });
+        });
+        </script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo"><img src="images/logo.png" alt="Mary's cake"></div>
+   <nav class="nav">
+  <div class="inner">
+
+    <!-- 開くボタン -->
+    <img src="images/nav_icon.png" alt="メニューを開く" id="nav_icon">
+
+    <!-- ドロワーメニュー -->
+    <div id="nav_inner">
+      <img src="images/nav_icon_close.png" alt="閉じる" id="nav_icon_close">
+      <ul id="menu">
+        <li><a href="#">TOP</a></li>
+        <li><a href="#">LINE UP</a></li>
+        <li><a href="#">ACCESS</a></li>
+        <li><a href="#">CONTACT</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+</header>
+
+<section id="top" class="hero">
+    <img src="images/Muscat cake .jpg" alt="マスカットケーキ" class="hero-img">
+    <img src="images/Veggie cake _br.jpg" alt="ベジケーキ　ブロッコリー" class="hero-img">
+</section>
+
+<section class="intro">
+    <p class="intro-text">
+        私たちのお店では、毎日の暮らしに少しの幸せを添えられるよう、素材にこだわったシンプルで優しいケーキをお届けしています。<br>
+        特別な日にも、何気ない日常にも、Mary’s Cake のケーキが皆さまの笑顔につながれば嬉しいです。
+    </p>
+</section>
+
+<section id="lineup" class="special">
+
+        <div class="wrapper">
+          <span class="double-content"> <h2> - Special edition menu --</h2></span>
+        </div>
+
+    <div class="item">
+        <img src="images/Veggie cake _en_s.jpg" alt="ベジケーキ　ズッキーニとパプリカのムース">
+        <div class="text">彩り豊かな野菜を主役にした、<br>
+            Mary’s Cake 限定の“ごはんケーキ”。<br>
+            ズッキーニのやさしい甘みと、ローストしたパプリカの爽やかな酸味をふんわりとしたムースに仕立て、層を重ねてケーキのように仕上げました。<br>
+            冷たい前菜としてワインやスパークリングとの相性も抜群です。</div>
+    </div>
+
+    <div class="item reverse">
+        <img src="images/Veggie cake _co_sjpg.jpg" alt="ベジケーキ　きゅうりとスモークサーモンのクリームチーズケーキ">
+        <div class="text">スモークサーモンの旨みとクリームチーズの濃厚なコクを、爽やかなきゅうりスライスが引き締める、バランスの良い一皿です。ライ麦パンを砕いて固めた香ばしい土台に、ディルを効かせたクリームチーズとレモン風味のサーモンを重ね彩りました。<br>
+            冷たい前菜としてワインやスパークリングとの相性も抜群です。</div>
+    </div>
+
+    <div class="item">
+        <img src="images/Veggie cake _br_s.jpg" alt="ベジケーキ　カブとブロッコリーのサラダケーキ">
+        <div class="text">見た目はケーキのように華やか、味わいはサラダとして楽しめるユニークな一皿。<br>  
+            蒸したブロッコリーの緑と、レモン風味にマリネしたカブの白を層に重ね、ヨーグルトソースで爽やかに仕上げました。<br>
+            全粒粉クラッカーの香ばしい土台にブロッコリーのほろ苦さとカブのやさしい甘みが見事に調和した一品です。</div>
+    </div>
+</section>
+<section id="sub_comment">
+
+    <div class="sub_comment">
+        <h3>フランスの老舗パティスリーで修行を積んだ店長マリーが、故郷・鹿児島に帰り開いた洋菓子店。<br>
+            「特別な日にも、何気ない日常にも、皆さまの笑顔につながるケーキを届けたい」――そんな想いから、Mary’s Cake は生まれました。
+            フランス仕込みの繊細な技術と鹿児島の豊かな素材を融合させたケーキが並びます。</h3>
+    </div>
+    <div class="sub_comment" class="sub_comment2">
+       <h3>「やさしい幸せ」を、ひとつひとつ丁寧に焼き上げてお届けします。誕生日やイベントなど、人生の特別な瞬間にふさわしいオーダーメイドケーキをご用意いたします。<br>
+        フランス仕込みの技術と鹿児島の素材を活かした一品で、笑顔あふれるひとときをお届けします。</h3> 
+    </div>
+      
+    
+</section>
+
+<footer class="footer">
+    <div id="ribbon">
+        <img src="images/リボン素材.png" alt="" class="ribbon">
+    </div>
+    <div id="end_logo">
+        <a href="#"><img src="images/logo.png" alt="Mary’s Cake"></a>
+    </div>
+    <div id="end_ menu">
+        <nav>
+                <ul>
+                    <li><a href="#">トップページ</a></li>
+                    <li><a href="#">商品紹介</a></li>
+                    <li><a href="#">アクセス</a></li>
+                    <li><a href="#">お問い合わせ</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+  <p><small>Copyright Mary's cake all rights reserved</small></p>
+</footer>
+
+</body>
+</html>

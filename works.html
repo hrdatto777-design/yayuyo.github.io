@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Works | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<canvas id="bg-canvas"></canvas>
+
+<header>
+  <div>My Portfolio</div>
+  <nav>
+    <a href="index.html">Top</a>
+    <a href="about.html">About</a>
+
+    <div class="nav-item">
+      <a href="works.html" class="active">Works</a>
+      <div class="dropdown">
+        <a href="banners.html">Banner/Leaflet</a>
+        <a href="web1.html">Website.1</a>
+        <a href="web2.html">Website.2</a>
+      </div>
+    </div>
+
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="works-page">
+
+<section class="works-hero">
+  <h1>Works</h1>
+  <p>これまでに制作した作品</p>
+</section>
+
+<section class="works-section">
+
+  <div class="works-grid">
+
+    <a href="banners.html" class="work-card">
+      <img src="images/web_img/banner.png">
+      <h3>バナー・リーフレット</h3>
+      <p>広告デザイン一覧</p>
+    </a>
+
+    <a href="web1.html" class="work-card">
+      <img src="images/web_img/website1.png">
+      <h3>Mary's Cake</h3>
+      <p>架空ケーキサイト</p>
+    </a>
+
+    <a href="web2.html" class="work-card">
+      <img src="images/web_img/website2.png">
+      <h3>鹿児島病院</h3>
+      <p>架空病院サイト</p>
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p>© Portfolio</p>
+  </div>
+</footer>
+
+<a href="#" class="back-to-top">↑</a>
+
+<script src="js/main.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/bg-animation.js" defer></script>
+</body>
+</html>
